@@ -1,4 +1,4 @@
-## Namen projekta
+# Namen projekta
 
 Namen našega projekta je razviti aplikacijo za **avtomatsko spremljanje osebnih financ**, ki odpravi potrebo po ročnem vnašanju podatkov o posameznih transakcijah.
 
