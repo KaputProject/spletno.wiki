@@ -155,3 +155,16 @@ Omogoča nalaganje PDF izpiskov in avtomatsko prepoznavanje transakcij preko zun
 **Uporaba:**
 - Uporabniki lahko naložijo bančni izpisek v PDF formatu preko spletnega vmesnika na podstrani `Accounts`
 - Po tem so preusmerjeni na stran, ki kaže transakcije, ki imajo povezane lokacije in tiste, ki jih še nimajo.
+
+### 10. Prikaz lokacij v obliki "Heatmap"
+
+Omogoča vizualizacijo uporabnikovih lokacij na zemljevidu z uporabo "Heatmap" prikaza, kjer barva predstavlja koliko je uporabnik zapravil na tisti lokaciji.
+
+**Način implementacije:**
+- Uporablja knjižnico `react-google-maps/api` za prikaz zemljevida, na katerem nato nastavi `heatMapLayer`.
+- Ta uporablja za prikaz podatke iz že filtriranih lokacij, ki so bile pridobljene iz baze podatkov.
+- Filtriranje glede na časovno obdobje se izvede na uporabniškem vmesniku.
+
+**Uporaba:**
+- Uporabniki lahko na podstrani `Locations` prikažejo svoje lokacije na zemljevidu z uporabo "Heatmap" vizualizacije, tako da kliknejo na gumb `Show Heatmap`.
+- Po tem se prikeže v levem zgornjem kotu zavihek, ki ima dva "slider"-ja, ki omogočata filtriranje prikazanih lokacij glede na časovno obdobje.
