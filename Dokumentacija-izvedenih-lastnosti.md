@@ -1,5 +1,3 @@
-## Izvedene lastnosti ("features")
-
 ### 1. Avtentikacija uporabnika (JWT)
 
 Omogoča varno prijavo uporabnikov in zaščito API poti.
