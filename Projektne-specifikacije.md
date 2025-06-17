@@ -1,12 +1,12 @@
-## Namen projekta
+## 1. Namen projekta
 
 Namen našega projekta je razviti aplikacijo za **avtomatsko spremljanje osebnih financ**, ki odpravi potrebo po ročnem vnašanju podatkov o posameznih transakcijah.
 
-#### Ciljne skupine uporabnikov:
+#### 1.1 Ciljne skupine uporabnikov:
 
 - Osebe, ki imajo na eni izmed podprtih bank odprt račun
 
-#### Najpogostejši problemi uporabnikov
+#### 1.2 Najpogostejši problemi uporabnikov
 
 - Ročno vnašanje datumov, krajev, zneskov za posamezne transakcije, ki je *zamudno in naporno*  
 - Pozabljanje vnosa posameznih transakcij, ki vodi do nekonsistentnih podatkov
@@ -14,7 +14,7 @@ Namen našega projekta je razviti aplikacijo za **avtomatsko spremljanje osebnih
 - Nezmožnost hitrega vpogleda v uporabnikove lokacije in njihove transakcije
 - Nezmožnost vpogleda v zgodovino transakcij glede na določen mesec ali leto
 
-## Opis rešitve
+## 2. Opis rešitve
 
 Naša rešitev je **aplikacija**, ki omogoča:
 
@@ -29,39 +29,39 @@ Naša rešitev je **aplikacija**, ki omogoča:
 - Prikaz lokacij in porabe pri njih na zemljevidu
   - Interaktivno prikaže porabo na še en način
 
-## Funkcionalne zahteve projekta
+## 3. Funkcionalne zahteve projekta
 
-### Ključne funkcionalnosti
+### 3.1 Ključne funkcionalnosti
 
-#### Uvoz in obdelava bančnih izpiskov (PDF)
+#### 3.1.1 Uvoz in obdelava bančnih izpiskov (PDF)
 - Uporabnik lahko naloži PDF izpisek, iz katerega se transakcije avtomatsko razpoznajo.
 - Sistem preveri, da transakcije niso podvojene in jih poveže z primerno lokacijo, nakar jih shrani v podatkovno bazo.
 
-#### Povezava transakcij z lokacijami
+#### 3.1.2 Povezava transakcij z lokacijami
 - Vse novo ustvarjene lokacije morajo biti povezane z lokacijo, kar lahko uporabnik stori ročno ali pa se zgodi avtomatsko med razpoznavanjem zapiska.
 - Če sistem sistem pri razpoznavanju transakcije ne prepozna lokacije, se ta shrani kot neznano. Nato lahko uporabnik z uporabo Google Maps API z klikom na eden gumb ročno doda novo, ki se nato dodeli vsem uporabnikovim lokacijam z istim identifier-jem.
 
-#### Prikaz porabe in analitike
+#### 3.1.3 Prikaz porabe in analitike
 - Aplikacija omogoča vizualni prikaz porabe, filtrirane po različnih kriterijih:
   - po lokacijah,
   - po računih,
   - skozi čas (mesečno, letno).
 
-#### Upravljanje z lokacijami, transakcijami in računi
+#### 3.1.4 Upravljanje z lokacijami, transakcijami in računi
 - Uporabnik lahko ročno doda, ureja ali odstrani lokacije, transakcije in račune.
 - Spremembe se takoj odražajo v prikazani analitiki in na ostalih podstraneh.
 
-#### Prijava in uporabniški računi
+#### 3.1.5 Prijava in uporabniški računi
 - Uporabnik se lahko registrira in prijavi, pri čemer more izbrati unikatno uporabniško ime in email.
 - V svojem profilu lahko ureja vse svoje podatke, spremeni profilno sliko in geslo
 
-### Sistemske zahteve
+### 3.2 Sistemske zahteve
 
-#### Strojna oprema za server
+#### 3.2.1 Strojna oprema za server
 - Minimalno: 1 jedrni CPU, 2 GB RAM
 - Priporočeno: 4 jedrni CPU, 16 GB RAM
 
-#### Programska oprema
+#### 3.2.2 Programska oprema
 Vse kar potrebuje server da zažene našo aplikacijo je naložen `Docker`, saj se vse kar naš projekt potrebuje dobi preko njega.
 
 Če želi uporabnik aplikacijo pognati brez `Dockerja`, mora imeti nameščeno sledečo programsko opremo:
@@ -70,10 +70,10 @@ Vse kar potrebuje server da zažene našo aplikacijo je naložen `Docker`, saj s
 - **[MongoDB](https://www.mongodb.com/try/download/community)** (za shranjevanje podatkov)
 - **[Git](https://git-scm.com/downloads)** (za kloniranje repozitorija)
 
-#### Zunanji vmesniki
+#### 3.2.3 Zunanji vmesniki
 - **[Google Maps API](https://developers.google.com/maps/documentation/javascript/place)** – za povezovanje transakcij z lokacijami
 - **[ExchangeRate-API](https://www.exchangerate-api.com)** – za dostop do menjalnih tečajev valut
 
-#### Varnostne zahteve
+#### 3.2.4 Varnostne zahteve
 - Uporaba JWT za avtentikacijo
 - Šifriranje gesel
