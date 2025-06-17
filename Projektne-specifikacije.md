@@ -42,7 +42,7 @@ Naša rešitev je **aplikacija**, ki omogoča:
 - Če sistem sistem pri razpoznavanju transakcije ne prepozna lokacije, se ta shrani kot neznano. Nato lahko uporabnik z uporabo Google Maps API z klikom na eden gumb ročno doda novo, ki se nato dodeli vsem uporabnikovim lokacijam z istim identifier-jem.
 
 #### Prikaz porabe in analitike
-- Aplikacija omogoča vizualni prikaz porabe po različnih kriterijih:
+- Aplikacija omogoča vizualni prikaz porabe, filtrirane po različnih kriterijih:
   - po lokacijah,
   - po računih,
   - skozi čas (mesečno, letno).
@@ -63,6 +63,12 @@ Naša rešitev je **aplikacija**, ki omogoča:
 
 #### Programska oprema
 Vse kar potrebuje server da zažene našo aplikacijo je naložen `Docker`, saj se vse kar naš projekt potrebuje dobi preko njega.
+
+Če želi uporabnik aplikacijo pognati brez `Dockerja`, mora imeti nameščeno sledečo programsko opremo:
+- **[Node.js](https://nodejs.org/en/download/)**
+- **[JDK 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html)** (za backend pri principih)
+- **[MongoDB](https://www.mongodb.com/try/download/community)** (za shranjevanje podatkov)
+- **[Git](https://git-scm.com/downloads)** (za kloniranje repozitorija)
 
 #### Zunanji vmesniki
 - **[Google Maps API](https://developers.google.com/maps/documentation/javascript/place)** – za povezovanje transakcij z lokacijami
