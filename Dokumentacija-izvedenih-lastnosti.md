@@ -156,6 +156,8 @@ Omogoča nalaganje PDF izpiskov in avtomatsko prepoznavanje transakcij preko zun
 - Uporabniki lahko naložijo bančni izpisek v PDF formatu preko spletnega vmesnika na podstrani `Accounts`
 - Po tem so preusmerjeni na stran, ki kaže transakcije, ki imajo povezane lokacije in tiste, ki jih še nimajo.
 
+---
+
 ### 10. Prikaz lokacij v obliki "Heatmap"
 
 Omogoča vizualizacijo uporabnikovih lokacij na zemljevidu z uporabo "Heatmap" prikaza, kjer barva predstavlja koliko je uporabnik zapravil na tisti lokaciji.
