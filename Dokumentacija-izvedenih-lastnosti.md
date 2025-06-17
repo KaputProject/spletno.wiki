@@ -1,17 +1,5 @@
 ## Izvedene lastnosti ("features")
 
-### 1. CRUD operacije za vse modele
-
-Ker smo želeli da lahko uporabnik v aplikaciji ročno dodaja, ureja in briše lokacije, transakcije, račune in izpiske, smo za vse te modele implementirali CRUD operacije. 
-
-To smo implementirali tako, da smo v `backend` mapi ustvarili ustrezne kontrolerje, v katerih smo naredili funkcije `create`,  `update`, `delete`, `show` in `list`. Tem smo nato dodali še ustrezne poti v njihovo `routes` datoteko.
-
-Implementirane CRUD operacije lahko uporabnik uporablja tako, da v spletnem vmesniku klikne pa primeren gumb oziroma izpolni ustrezen obrazec, nakar se pošlje `HTTP` zahteva na ustrezno pot, ki preusmeri na ustrezno funkcijo v kontrolerju, ki to zahtevo obravnava.
-
----
-
-## Izvedene lastnosti ("features")
-
 ### 1. Avtentikacija uporabnika (JWT)
 
 Omogoča varno prijavo uporabnikov in zaščito API poti.
