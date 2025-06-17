@@ -80,3 +80,25 @@ Prikaz z filtriranjem na leto 2025:
 Prikaz s filtriranjem na mesec in leto:
 
 ![Heatmap 2024-09](images/heatmap-2.png)
+
+## 5. Iskanje na zemljevidu z uporabo večkotnika
+
+Uporabnik lahko lokacije prikazane na zemljevidu filtrira tudi glede na njihovo fizično lokacijo.
+
+### 5.1 Koraki izvedbe
+* V navigacijskem stolpcu na levi strani kliknite na `Locations`
+* Med gumbi na desni strani kliknite na `Polygon Filter`
+
+![Polygon Filter Gumb](images/polygon-filter-button.png)
+
+* Na zemljevidu z levim klikom miške izberite štiri točke, ki tvorijo večkotnik, ki ga želite uporabiti za filtriranje lokacij
+* Kliknite na gumb `Search in Polygon`
+
+### 5.2 Rezultat
+Po uspešnem iskanju se desno od zemljevida prikažejo le lokacije, ki se nahajajo znotraj izbranega večkotnika. Prav tako se samo te prikažejo na zemljevidu.
+
+Pred iskanjem:
+![Pred iskanjem](images/polygon-before.png)
+
+Po iskanju:
+![Po iskanju](images/polygon-after.png)
